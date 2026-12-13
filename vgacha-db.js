@@ -1,6 +1,6 @@
 /* VGacha — base de données (v2), exportée depuis le panel admin. Voir la structure : rarities / sections / series / cards. */
 window.VGACHA_DB = {
-  rev: "mwy3qqng",
+  rev: "mxmdllgf",
   rarities: [
     {"key":"Base","prefix":""},
     {"key":"SR","prefix":"SR-"},
@@ -36,7 +36,8 @@ window.VGACHA_DB = {
     {"key":"Zevent","count":1,"color":"#eab308","rule":{"series":"Zevent"}},
     {"key":"Fluff Event 2026","count":3,"color":"#fda4af","rule":{"series":"Fluff Event 2026"}},
     {"key":"Spooky","count":1,"color":"#a855f7","rule":{"series":"Spooky"}},
-    {"key":"Halloween","count":1,"color":"#ea580c","all":true}
+    {"key":"Halloween","count":1,"color":"#ea580c","all":true},
+    {"key":"Vgacha1","count":1,"color":"#6366f1","all":true}
   ],
   series: [
     {"key":"Base","sections":["Basique","Bêta","Shiny","Dark","Rainbow"],"hidden":true},
@@ -56,7 +57,8 @@ window.VGACHA_DB = {
     {"key":"Zevent","sections":["Zevent"]},
     {"key":"Fullart","sections":["Fullart","Signed Fullart"]},
     {"key":"Fluff Event 2026","sections":["Fluff Event 2026"]},
-    {"key":"Spooky","sections":["Spooky"]}
+    {"key":"Spooky","sections":["Spooky"]},
+    {"key":"Vgacha1","sections":["Vgacha1"]}
   ],
   bonusCards: ["Hiwamari"],
   cards: [
@@ -715,6 +717,10 @@ window.VGACHA_DB = {
     {"name":"Zwar_Vtuber","rarities":["Base"],"series":["Base"],"sections":[]},
     {"name":"AthemosVT","rarities":["Base"],"series":["Base"],"sections":[]},
     {"name":"Astreachan","rarities":["Base"],"series":["Base"],"sections":[]},
-    {"name":"Phyla Miila","rarities":["Base"],"series":["Base"],"sections":[]}
+    {"name":"Phyla Miila","rarities":["Base"],"series":["Base"],"sections":[]},
+    {"name":"LunaLaSorcière","rarities":["Base"],"series":["Base"],"sections":[]},
+    {"name":"Panda Paume","rarities":["Base"],"series":["Base"],"sections":[]},
+    {"name":"Najesti","rarities":["Base"],"series":["Base"],"sections":[]},
+    {"name":"Dannyhell_exe","rarities":["Base"],"series":["Base"],"sections":[]}
   ],
 };
